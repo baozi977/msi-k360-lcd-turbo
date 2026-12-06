@@ -1,0 +1,24 @@
+# Proprietary MSI stock firmware & official flasher binaries (do not commit to Git)
+stock/
+flasher/
+
+# Compiled firmware images, build artifacts & personal media outputs
+build/*.bin
+build/*.log
+build/pyinstaller_work/
+build/pyinstaller_spec/
+dist/
+output/
+golden/
+
+# Local personal helper scripts
+tools/encode_miku_p8.py
+
+# Python / OS / IDE noise
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.spec
+.DS_Store
+Thumbs.db

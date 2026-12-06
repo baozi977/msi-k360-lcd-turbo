@@ -1,0 +1,158 @@
+{
+  "workers": 4,
+  "all_passed": true,
+  "tests": {
+    "test1_tmr1_double_irq_fix": {
+      "passed": true,
+      "stock": {
+        "isr_entries": 1000,
+        "tail_chains": 500,
+        "sys_tick_delta": 1000,
+        "expired_count": 25,
+        "gif_rem_ms": 0
+      },
+      "p8": {
+        "isr_entries": 500,
+        "tail_chains": 0,
+        "sys_tick_delta": 500,
+        "expired_count": 12,
+        "gif_rem_ms": 20
+      },
+      "p8_spurious_guarded": true,
+      "elapsed_sec": 18.62
+    },
+    "test2_k360s_all_codecs_bit_exact": {
+      "passed": true,
+      "cases": {
+        "codec0_raw565_64mhz_portrait": {
+          "bytes": 185792,
+          "max_hz": 64000000,
+          "rects_drawn": 4,
+          "mismatches": 0
+        },
+        "codec1_pal8_64mhz_portrait": {
+          "bytes": 94508,
+          "max_hz": 64000000,
+          "rects_drawn": 4,
+          "mismatches": 0
+        },
+        "codec2_rle565_48mhz_portrait": {
+          "bytes": 42762,
+          "max_hz": 48000000,
+          "rects_drawn": 4,
+          "mismatches": 0
+        },
+        "codec3_rlepal8_64mhz_portrait": {
+          "bytes": 21016,
+          "max_hz": 64000000,
+          "rects_drawn": 4,
+          "mismatches": 0
+        },
+        "codec3_rlepal8_64mhz_landscape": {
+          "bytes": 16624,
+          "max_hz": 64000000,
+          "rects_drawn": 4,
+          "mismatches": 0
+        }
+      },
+      "elapsed_sec": 279.92
+    },
+    "test3_k360s_60fps_benchmark_and_pacing": {
+      "passed": true,
+      "raw565_full_100pct": {
+        "blob_bytes": 307280,
+        "f0_ms": 20.01,
+        "f0_fps_max": 50.0,
+        "f1_ms": 20.01,
+        "f1_fps_max": 50.0,
+        "f1_spi2_bytes": 153614,
+        "f1_ramwr_pixels": 76800
+      },
+      "rlepal8_full_100pct": {
+        "blob_bytes": 97001,
+        "f0_ms": 20.02,
+        "f0_fps_max": 50.0,
+        "f1_ms": 20.02,
+        "f1_fps_max": 50.0,
+        "f1_spi2_bytes": 153614,
+        "f1_ramwr_pixels": 76800
+      },
+      "rlepal8_delta_50pct": {
+        "blob_bytes": 59064,
+        "f0_ms": 20.02,
+        "f0_fps_max": 50.0,
+        "f1_ms": 10.02,
+        "f1_fps_max": 99.8,
+        "f1_spi2_bytes": 76814,
+        "f1_ramwr_pixels": 38400
+      },
+      "rlepal8_delta_25pct": {
+        "blob_bytes": 40116,
+        "f0_ms": 20.02,
+        "f0_fps_max": 50.0,
+        "f1_ms": 5.02,
+        "f1_fps_max": 199.2,
+        "f1_spi2_bytes": 38414,
+        "f1_ramwr_pixels": 19200
+      },
+      "pacing_60fps_ms": [
+        0,
+        16,
+        33,
+        50,
+        66,
+        83,
+        100
+      ],
+      "pacing_25fps_ms": [
+        0,
+        40,
+        80,
+        120,
+        160,
+        200,
+        240,
+        280,
+        320,
+        360,
+        400
+      ],
+      "elapsed_sec": 274.69
+    },
+    "test4_k360s_corrupt_bounds_safety": {
+      "passed": true,
+      "corrupt_cases_survived": 6,
+      "elapsed_sec": 52.52
+    },
+    "test5_gif_regression_and_10mb": {
+      "passed": true,
+      "pet_frames": 20,
+      "erased_blocks_3mb": 49,
+      "elapsed_sec": 166.97
+    },
+    "test6_k360s_pdma_stall_wdt_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "fault_kind": 1,
+      "elapsed_sec": 81.97
+    },
+    "test7_spi2_freeze_wdt_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "elapsed_sec": 67.88
+    },
+    "test8_hardfault_mid_k360s_64mhz_burst": {
+      "passed": true,
+      "pdma_xfers_at_trap": 4,
+      "restored_hz": 48000000,
+      "elapsed_sec": 82.99
+    },
+    "test9_bootloop_and_ldrom_isp_recovery": {
+      "passed": true,
+      "bootloop_fault_kind": 3,
+      "ldrom_ok": true,
+      "elapsed_sec": 87.81
+    }
+  },
+  "elapsed_sec": 290.42
+}

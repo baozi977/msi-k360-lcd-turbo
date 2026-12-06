@@ -1,0 +1,105 @@
+{
+  "cave_base": 184320,
+  "cave_size": 1004,
+  "mailbox_addr": 537001728,
+  "hooks": {
+    "hardfault_lit": {
+      "addr": "0x0022C",
+      "old_hex": "f55d0000",
+      "new_hex": "f5d00200"
+    },
+    "splash_show_gif": {
+      "addr": "0x06E3C",
+      "old_hex": "01f050f9",
+      "new_hex": "26f092f9"
+    },
+    "mainloop_isp_poll": {
+      "addr": "0x06E4C",
+      "old_hex": "01f05afe",
+      "new_hex": "26f0a0f9"
+    },
+    "spim_dmm_tail": {
+      "addr": "0x075EE",
+      "old_hex": "236000bf",
+      "new_hex": "25f007fd"
+    },
+    "main_spim_init": {
+      "addr": "0x0EC84",
+      "old_hex": "00f014f9",
+      "new_hex": "1ef0c4f9"
+    }
+  },
+  "symbols": {
+    "safety_boot_init_and_spim_init": "0x0002D010",
+    "safety_hardfault_handler": "0x0002D0F4",
+    "safety_mainloop_hook": "0x0002D190",
+    "safety_spim_dmm_trampoline": "0x0002D000",
+    "safety_spim_pre_dmm": "0x0002D208",
+    "safety_splash_show_gif": "0x0002D164"
+  },
+  "frozen_safety_ranges": [
+    {
+      "name": "SystemInit",
+      "start": "0x085D8",
+      "end": "0x0865A"
+    },
+    {
+      "name": "SYS_Init",
+      "start": "0x0F360",
+      "end": "0x0F3F2"
+    },
+    {
+      "name": "UART_Cmd_And_LDROM_ISP",
+      "start": "0x08B04",
+      "end": "0x095B0"
+    },
+    {
+      "name": "CPU_Reset_Helper",
+      "start": "0x07E08",
+      "end": "0x07E3E"
+    }
+  ],
+  "audit": {
+    "size": 185324,
+    "sum16": "0x39B1",
+    "sha256": "6552156963ebf65c16fb07c767cce484e227047fb393849cfeec95bfcf282f91",
+    "diffs": [
+      [
+        "0x0022D",
+        "0x0022F"
+      ],
+      [
+        "0x06E3C",
+        "0x06E3D"
+      ],
+      [
+        "0x06E3E",
+        "0x06E3F"
+      ],
+      [
+        "0x06E4C",
+        "0x06E4D"
+      ],
+      [
+        "0x06E4E",
+        "0x06E50"
+      ],
+      [
+        "0x075EE",
+        "0x075F2"
+      ],
+      [
+        "0x0EC84",
+        "0x0EC85"
+      ],
+      [
+        "0x0EC86",
+        "0x0EC87"
+      ],
+      [
+        "0x2CF7C",
+        "0x2D3EC"
+      ]
+    ]
+  }
+}

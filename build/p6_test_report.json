@@ -1,0 +1,208 @@
+{
+  "elapsed_sec": 466.43,
+  "workers": 4,
+  "spi2_insns_per_byte": 32,
+  "all_passed": true,
+  "tests": {
+    "test1_cold_boot_dual_gate": {
+      "passed": true,
+      "boot_insns": 19496357,
+      "splash_mm": 0,
+      "splash_p6_pdma_xfers": 0
+    },
+    "test2_pet_v3_20frame_golden": {
+      "passed": true,
+      "frames": 20,
+      "mismatches": 0,
+      "p6_lzw_fast_frames": 20,
+      "p6_pdma_xfers": 9098,
+      "p6_pdma_bytes": 1032936,
+      "avg_insns": 3158319.5,
+      "avg_est_ms_192mhz": 16.45,
+      "avg_set_window": 624.9,
+      "avg_spi2_bytes": 61927.5
+    },
+    "test3_anime_64c": {
+      "f0_stock": {
+        "gif": "anime_k360_final.gif",
+        "mode": "stock",
+        "frame": 0,
+        "insns": 38702847,
+        "est_ms_192mhz": 201.58,
+        "est_fps_max": 4.96,
+        "set_window": 29722,
+        "spi2_bytes": 569708,
+        "ramwr_pixels": 76800,
+        "fb_sha": "87b2aacbec48653d69414842a7e12aa5901bd28e8b3321fc0e17ee164ac9b9ac"
+      },
+      "f0_p6": {
+        "gif": "anime_k360_final.gif",
+        "mode": "p6",
+        "frame": 0,
+        "insns": 5019921,
+        "est_ms_192mhz": 26.15,
+        "est_fps_max": 38.25,
+        "set_window": 1,
+        "spi2_bytes": 153614,
+        "ramwr_pixels": 76800,
+        "fb_sha": "87b2aacbec48653d69414842a7e12aa5901bd28e8b3321fc0e17ee164ac9b9ac",
+        "p6": {
+          "p6_pdma_xfers": 320,
+          "p6_pdma_bytes": 153600,
+          "p6_fullframe_frames": 1,
+          "p6_lzw_fast_frames": 1
+        },
+        "p5": {
+          "p5_fast_frames": 1,
+          "p5_fallback_frames": 0,
+          "p5_spans_flushed": 1,
+          "p5_erase_blocks": 0
+        }
+      },
+      "f36_stock": {
+        "gif": "anime_k360_final.gif",
+        "mode": "stock",
+        "frame": 36,
+        "insns": 30999271,
+        "est_ms_192mhz": 161.45,
+        "est_fps_max": 6.19,
+        "set_window": 21036,
+        "spi2_bytes": 448104,
+        "ramwr_pixels": 76800,
+        "fb_sha": "23649432cb9ec95566b47fc0feff0cfe89312340179b30f235354134067bb246"
+      },
+      "f36_p6": {
+        "gif": "anime_k360_final.gif",
+        "mode": "p6",
+        "frame": 36,
+        "insns": 5017867,
+        "est_ms_192mhz": 26.13,
+        "est_fps_max": 38.26,
+        "set_window": 1,
+        "spi2_bytes": 153614,
+        "ramwr_pixels": 76800,
+        "fb_sha": "23649432cb9ec95566b47fc0feff0cfe89312340179b30f235354134067bb246",
+        "p6": {
+          "p6_pdma_xfers": 320,
+          "p6_pdma_bytes": 153600,
+          "p6_fullframe_frames": 1,
+          "p6_lzw_fast_frames": 1
+        },
+        "p5": {
+          "p5_fast_frames": 1,
+          "p5_fallback_frames": 0,
+          "p5_spans_flushed": 1,
+          "p5_erase_blocks": 0
+        }
+      }
+    },
+    "test3_anime_256c": {
+      "f0_stock": {
+        "gif": "anime_k360_p5_256c_best.gif",
+        "mode": "stock",
+        "frame": 0,
+        "insns": 37021934,
+        "est_ms_192mhz": 192.82,
+        "est_fps_max": 5.19,
+        "set_window": 27734,
+        "spi2_bytes": 541876,
+        "ramwr_pixels": 76800,
+        "fb_sha": "2be0911299a4d4c99f35176a2a5ffa78b2042c1e9389216bfc2f5bea075bcd04"
+      },
+      "f0_p6": {
+        "gif": "anime_k360_p5_256c_best.gif",
+        "mode": "p6",
+        "frame": 0,
+        "insns": 5037221,
+        "est_ms_192mhz": 26.24,
+        "est_fps_max": 38.12,
+        "set_window": 1,
+        "spi2_bytes": 153614,
+        "ramwr_pixels": 76800,
+        "fb_sha": "2be0911299a4d4c99f35176a2a5ffa78b2042c1e9389216bfc2f5bea075bcd04",
+        "p6": {
+          "p6_pdma_xfers": 320,
+          "p6_pdma_bytes": 153600,
+          "p6_fullframe_frames": 1,
+          "p6_lzw_fast_frames": 1
+        },
+        "p5": {
+          "p5_fast_frames": 1,
+          "p5_fallback_frames": 0,
+          "p5_spans_flushed": 1,
+          "p5_erase_blocks": 0
+        }
+      },
+      "f36_stock": {
+        "gif": "anime_k360_p5_256c_best.gif",
+        "mode": "stock",
+        "frame": 36,
+        "insns": 36343457,
+        "est_ms_192mhz": 189.29,
+        "est_fps_max": 5.28,
+        "set_window": 26243,
+        "spi2_bytes": 521002,
+        "ramwr_pixels": 76800,
+        "fb_sha": "e0bf144d33627a1ad412bed8409a892f5ace0457161fc19c33f3d15c62cd78ce"
+      },
+      "f36_p6": {
+        "gif": "anime_k360_p5_256c_best.gif",
+        "mode": "p6",
+        "frame": 36,
+        "insns": 5045570,
+        "est_ms_192mhz": 26.28,
+        "est_fps_max": 38.05,
+        "set_window": 1,
+        "spi2_bytes": 153614,
+        "ramwr_pixels": 76800,
+        "fb_sha": "e0bf144d33627a1ad412bed8409a892f5ace0457161fc19c33f3d15c62cd78ce",
+        "p6": {
+          "p6_pdma_xfers": 320,
+          "p6_pdma_bytes": 153600,
+          "p6_fullframe_frames": 1,
+          "p6_lzw_fast_frames": 1
+        },
+        "p5": {
+          "p5_fast_frames": 1,
+          "p5_fallback_frames": 0,
+          "p5_spans_flushed": 1,
+          "p5_erase_blocks": 0
+        }
+      }
+    },
+    "test4_synthetic_edge_and_lzw": {
+      "passed": true,
+      "holes_disp2_fast": 3,
+      "interlace_lct_fast": 1,
+      "cliprect_fast": 2,
+      "landscape_320x240_win": 1,
+      "landscape_pdma_xfers": 240,
+      "lzw_stress_mcs2_and_4096_12bit": 2,
+      "f1050_p6_lzw_fast": 2
+    },
+    "test5_10mb_slot_and_erase_safety": {
+      "passed": true,
+      "erase_4mb_kicks": 66
+    },
+    "test6_pdma_stall_wdt_safemode": {
+      "passed": true,
+      "hang_pc": "0x0002E17E",
+      "safe_mode": 1,
+      "mm": 0
+    },
+    "test7_spi2_freeze_wdt_safemode": {
+      "passed": true,
+      "safe_mode": 1
+    },
+    "test8_hardfault_pdma_disarm_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "mm": 0
+    },
+    "test9_bootloop_and_ldrom_recovery": {
+      "passed": true,
+      "normal": true,
+      "safe": true
+    }
+  }
+}

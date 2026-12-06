@@ -1,0 +1,121 @@
+{
+  "elapsed_sec": 744.46,
+  "all_passed": true,
+  "tests": {
+    "test1_cold_boot_dual_gate": {
+      "passed": true,
+      "boot_insns": 17191812,
+      "splash_perf_active": 0,
+      "splash_patch2_frames": 0,
+      "splash_patch3a_calls": 0,
+      "splash_frame0_mismatches": 0,
+      "mainloop_perf_active": "0xA55A0001",
+      "boot_healthy": 1
+    },
+    "test2_20frame_fifo_golden_regression": {
+      "passed": true,
+      "frames": 20,
+      "total_mismatch_pixels": 0,
+      "patch2_frames": 20,
+      "patch3a_calls": 50768,
+      "patch3a_bytes": 1063592,
+      "total_spi2_txfull_waits": 4009626,
+      "total_rxfbclr_count": 50768,
+      "final_rx_fifo_level": 0,
+      "final_rxovif": false,
+      "stock_5f_avg_busy_polls": 636451.2,
+      "p3_5f_avg_busy_polls": 660592.4,
+      "busy_poll_reduction_ratio": 0.96,
+      "stock_5f_avg_insns": 7455508.2,
+      "p3_5f_avg_insns": 6622228.0,
+      "insns_saved_per_frame_5f": 833280.2,
+      "insn_speedup_ratio": 1.13,
+      "note_busy_polls": "Raw STATUS read count rises slightly because TXFULL poll is 3 insns vs Stock 5 insns per 24-insn byte window.",
+      "p3_20f_avg_busy_polls": 546592.7,
+      "p3_20f_avg_insns": 5914377.4,
+      "p3_frame0_insns": 10748696,
+      "p3_frame1_insns": 6097171,
+      "stock_frame0_insns": 12655243,
+      "stock_frame0_busy_polls": 1201488,
+      "p3_frame0_busy_polls": 1274268
+    },
+    "test3_official_anim1_480b_bursts": {
+      "passed": true,
+      "frames": 5,
+      "sha_match_all_5": true,
+      "stock_f0_busy_polls": 948480,
+      "p3_f0_busy_polls": 1046720,
+      "f0_busy_poll_reduction_ratio": 0.91,
+      "stock_f0_insns": 10031139,
+      "p3_f0_insns": 8042998,
+      "f0_insns_saved": 1988141,
+      "f0_insn_speedup_ratio": 1.25,
+      "stock_5f_avg_busy_polls": 204230.4,
+      "p3_5f_avg_busy_polls": 223874.0,
+      "stock_5f_avg_insns": 2284629.8,
+      "p3_5f_avg_insns": 1884222.8,
+      "p3_f0_txfull_waits": 852480,
+      "p3_f0_rxfbclr_count": 320
+    },
+    "test4_patch2_tmr1_pacing": {
+      "passed": true,
+      "overrun_period_insns": 214973,
+      "under_period_insns": 365830,
+      "pacing_period_insns": 110857,
+      "stock_overrun_bc": 0,
+      "p3_overrun_bc": 1,
+      "p3_overrun_ticks": 49,
+      "p3_primask_after": 0,
+      "p3_splash_overrun_bc": 0,
+      "p3_under_budget_bc": 0,
+      "p3_under_budget_elapsed_ms": 16,
+      "stock_3f_elapsed_ticks": 320,
+      "p3_3f_elapsed_ticks": 201,
+      "stock_3f_insns": 35474243,
+      "p3_3f_insns": 22282261,
+      "pacing_fps_speedup_ratio": 1.59
+    },
+    "test5_patch1_spim_cache_invalidate": {
+      "passed": true,
+      "cdinval_count": 2,
+      "num_images": 20,
+      "frame0_mismatches": 0
+    },
+    "test6_spi2_freeze_inside_p3_wdt_safemode": {
+      "passed": true,
+      "hang_pc": "0x0002D352",
+      "wdt_timed_out": true,
+      "safe_mode": 1,
+      "last_fault_kind": 1,
+      "perf_active_in_safemode": 0,
+      "patch2_frames_in_safemode": 0,
+      "patch3a_calls_in_safemode": 0,
+      "wdt_enabled_in_safemode": false,
+      "frame0_mismatches": 0
+    },
+    "test7_hardfault_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "last_fault_kind": 2,
+      "fault_pc": "0x0002D255",
+      "perf_active_in_safemode": 0,
+      "frame0_mismatches": 0
+    },
+    "test8_bootloop_3x_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "last_fault_kind": 3,
+      "boot_fail_count": 3,
+      "frame0_mismatches": 0
+    },
+    "test9_ldrom_isp_recovery": {
+      "passed": true,
+      "normal_mode_ldrom_requested": true,
+      "normal_mode_wdt_enabled_at_ldrom_entry": false,
+      "normal_mode_perf_cleared": true,
+      "safe_mode_ldrom_requested": true,
+      "safe_mode_wdt_enabled_at_ldrom_entry": false,
+      "safe_mode_perf_cleared": true
+    }
+  }
+}

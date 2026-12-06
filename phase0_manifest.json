@@ -1,0 +1,98 @@
+{
+  "phase": "Phase 0",
+  "generated_at": "2026-12-03T15:25:00+08:00",
+  "device": {
+    "product": "MPG CORELIQUID K360",
+    "usb_vid": "0x0DB0",
+    "usb_pid": "0xB130",
+    "model_index": 48,
+    "model_index_hex": "0x30",
+    "live_versions": {
+      "lcfan_aprom_ver": "v000B",
+      "lcfan_ldrom_ver": "v0105",
+      "lcfan_aprom_checksum": "0x1316",
+      "m481_oled_ver": "0x05",
+      "m481_oled_checksum": "0xFBC9",
+      "spiflash_ver_hardcoded": "0x05"
+    },
+    "match_status": "EXACT_BIT_MATCH_V0005_V000B"
+  },
+  "stock_images": {
+    "MS_B130_LCLCD_v0005_20210617_woCKS.bin": {
+      "zip_entry": "B130_v000B_0005_v0A0B_0A05_v0B0B_0B14/MS_B130_LCLCD_v0005_20210617_woCKS.bin",
+      "size_bytes": 184188,
+      "sum16_hex": "0xFBC9",
+      "sum32_hex": "0x00D5FBC9",
+      "sha256": "eee6650d77f27488cdade01d162dfcb5d78e76505ff15bea7a3feb637d6ff9de"
+    },
+    "MS_B130_LCFAN_v000B_20210610.bin": {
+      "zip_entry": "B130_v000B_0005_v0A0B_0A05_v0B0B_0B14/MS_B130_LCFAN_v000B_20210610.bin",
+      "size_bytes": 126976,
+      "sum16_hex": "0x1316",
+      "sum32_hex": "0x018A1316",
+      "sha256": "5e9991c2515b82c891b426ddd28043dbf50ddf51ad96ccc09bf737c2cc885748"
+    },
+    "MS_B130_SPIFLASH_v0005_20210617.bin": {
+      "zip_entry": "B130_v000B_0005_v0A0B_0A05_v0B0B_0B14/MS_B130_SPIFLASH_v0005_20210617.bin",
+      "size_bytes": 3512124,
+      "sum16_hex": "0xA50A",
+      "sum32_hex": "0x156BA50A",
+      "sha256": "a4702dd0607fea2e8e9b10b68c180cb29089f10a11e0663f2396b8cacedacd37"
+    }
+  },
+  "test_artifacts": {
+    "pet_msi_plan_a_v3.gif": {
+      "size_bytes": 80735,
+      "sha256": "92d883930fdb25b8c27e1d9a8b75b8d467a97d9e03f210d44a375b0259cda39e"
+    }
+  },
+  "lcfan_ldrom_isp_bridge_proof": {
+    "tx_router_addr": "0x07992..0x079A2",
+    "tx_passthrough_fn": "0x05EE8",
+    "rx_passthrough_fn": "0x05F52..0x05FE8",
+    "force_flag_cmd_0xd0_0xfa_addr": "0x03604..0x0360E",
+    "flag_sram_addr": "0x20000310",
+    "ldrom_hid_report_id": "0x02",
+    "ldrom_hid_cmd_handler": "0x1E3C0..0x1E4B0",
+    "supported_cmds": [
+      "0xAE Connect",
+      "0xA4 SyncPackno",
+      "0xA3 EraseAll",
+      "0xA0 UpdateAPROM",
+      "0xAD Reset",
+      "0xAF Disconnect"
+    ],
+    "note": "LCFAN forwards HID Report 0x02 packets directly to M481 UART without requiring M481 APROM alive."
+  },
+  "m481_lclcd_v0005_key_addresses": {
+    "aprom_limit_cmp": "0x05DAA (0x80000 = 512 KB)",
+    "firmware_end": "0x02CF7C",
+    "code_cave_range": "0x02D000..0x07FFFF",
+    "sp_initial": "0x20011558",
+    "sram_literal_max": "0x20027088",
+    "spi2_base": "0x40063000 (48 MHz @0x0D9BC)",
+    "pdma_base": "0x40008000 (unused: 0 refs)",
+    "wdt_base": "0x40040000 (unused: 0 refs)",
+    "wwdt_base": "0x40040100 (unused: 0 refs)",
+    "spim_base": "0x40007000 (CACHEOFF=0 @0x0EF70, missing CDINVAL)",
+    "vectors_fault_mem_bus_usage": [
+      "Vec[3]=0x00000215",
+      "Vec[4]=0x00000275",
+      "Vec[5]=0x00000277",
+      "Vec[6]=0x00000279"
+    ],
+    "boot_splash_loop": "0x06E34..0x06E4A",
+    "uart_cmd_dispatcher": "0x06E4C -> 0x08B04",
+    "ldrom_isp_entry": "0x09564..0x095A6 (FMC->ISPCTL|=2 -> 0x07E08)",
+    "show_gif": "0x080E0",
+    "show_gif_timer_clear": "0x08182..0x081AA (bl 0x37b4 at 0x0819C)",
+    "gui_gif_draw_sub": "0x037B4",
+    "gui_gif_draw_sub_ex": "0x037D4",
+    "gui_gif_get_info": "0x03A78",
+    "gui_gif_draw_from_file": "0x0C0BC",
+    "lcd_write_data_multiple": "0x0E118..0x0E14E",
+    "spim_enter_dmm": "0x075A4",
+    "get_oled_fw_version_const": "0x094B8 (0x05)",
+    "get_oled_spiflash_version_const": "0x0951C (0x05)"
+  }
+}

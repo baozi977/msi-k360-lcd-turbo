@@ -1,0 +1,73 @@
+{
+  "elapsed_sec": 211.94,
+  "all_passed": true,
+  "tests": {
+    "test1_cold_boot_wdt": {
+      "passed": true,
+      "boot_insns": 5659009,
+      "madctl": "0xC0",
+      "boot_fail_before_loop": 1,
+      "boot_fail_after_loop": 0,
+      "boot_healthy": 1,
+      "wdt_enabled": true,
+      "wdt_rsten": true,
+      "wdt_toutsel": 7,
+      "wdt_kicks_after_500ms": 3,
+      "rate_limiter_verified": true,
+      "cdinval_count": 1
+    },
+    "test2_20frame_golden_regression": {
+      "passed": true,
+      "frames": 20,
+      "total_mismatch_pixels": 0,
+      "wdt_timed_out": false,
+      "wdt_kicks": 22
+    },
+    "test3_spim_cache_invalidate": {
+      "passed": true,
+      "stock_cdinval": 0,
+      "stock_stale_num_images": 37,
+      "stock_mismatch_pixels": 76800,
+      "patched_cdinval": 2,
+      "patched_spim_inval_count": 2,
+      "patched_num_images": 20,
+      "patched_mismatch_pixels": 0
+    },
+    "test4_hang_wdt_safemode": {
+      "passed": true,
+      "wdt_timed_out": true,
+      "safe_mode": 1,
+      "last_fault_kind": 1,
+      "wdt_enabled_in_safemode": false,
+      "cdinval_bypassed": true,
+      "frame0_mismatches": 0
+    },
+    "test5_hardfault_safemode": {
+      "passed": true,
+      "sysresetreq_count": 1,
+      "safe_mode": 1,
+      "last_fault_kind": 2,
+      "fault_pc": "0x0002D123",
+      "fault_lr": "0x00006E51",
+      "fault_cfsr": "0x00008200",
+      "fault_bfar": "0xBAD00000",
+      "wdt_enabled_in_safemode": false,
+      "frame0_mismatches": 0
+    },
+    "test6_bootloop_3x_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "last_fault_kind": 3,
+      "boot_fail_count": 3,
+      "wdt_enabled_in_safemode": false,
+      "frame0_mismatches": 0
+    },
+    "test7_ldrom_isp_recovery": {
+      "passed": true,
+      "normal_mode_ldrom_requested": true,
+      "normal_mode_wdt_enabled_at_ldrom_entry": false,
+      "safe_mode_ldrom_requested": true,
+      "safe_mode_wdt_enabled_at_ldrom_entry": false
+    }
+  }
+}

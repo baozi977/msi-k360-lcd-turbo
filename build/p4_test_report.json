@@ -1,0 +1,110 @@
+{
+  "elapsed_sec": 627.65,
+  "all_passed": true,
+  "tests": {
+    "test1_cold_boot_dual_gate": {
+      "passed": true,
+      "boot_insns": 17191820,
+      "splash_perf_active": 0,
+      "splash_index_builds": 0,
+      "splash_fast_frames": 0,
+      "splash_fallback_frames": 1,
+      "splash_cache_magic": 0,
+      "splash_frame0_mismatches": 0,
+      "mainloop_perf_active": "0xA55A0001"
+    },
+    "test2_pet_v3_20frame_golden": {
+      "passed": true,
+      "frames": 20,
+      "total_mismatch_pixels": 0,
+      "get_image_info_calls": 0,
+      "index_builds": 1,
+      "fast_frames": 20,
+      "fallback_frames": 0,
+      "avg_insns_fifo": 5836519.5
+    },
+    "test3_long_builtin_o1_scaling": {
+      "passed": true,
+      "builtin7_60f": {
+        "stock_gii_calls": 3,
+        "p4_gii_calls": 0,
+        "f0_stock_lines": 298,
+        "f0_p4_lines": 2814,
+        "f59_stock_lines": 2734,
+        "f59_p4_lines": 152,
+        "f59_spim_line_reduction": 17.99,
+        "f59_stock_scan_insns": 499126,
+        "f59_p4_scan_insns": 60967,
+        "f59_scan_speedup": 8.19
+      },
+      "builtin2_75f": {
+        "stock_gii_calls": 3,
+        "p4_gii_calls": 0,
+        "f74_stock_lines": 1204,
+        "f74_p4_lines": 136,
+        "f74_spim_line_reduction": 8.85,
+        "f74_stock_scan_insns": 307569,
+        "f74_p4_scan_insns": 60966,
+        "f74_scan_speedup": 5.04
+      }
+    },
+    "test4_synthetic_edge_cases_bit_exact": {
+      "passed": true,
+      "disposal2_fast_frames": 3,
+      "delay_zero_normalized_cs": 10,
+      "lct_fast_frames": 2,
+      "over260_cache_magic": 0,
+      "over260_fallback_frames": 2,
+      "malformed_fallback_frames": 1
+    },
+    "test5_hot_overwrite_cache_invalidation": {
+      "passed": true,
+      "cdinval_count": 2,
+      "pet_num_images": 20,
+      "pet_mismatches": 0,
+      "builds_after_cdinval": 1,
+      "builds_after_same_size_overwrite": 2,
+      "same_size_sha_match": true
+    },
+    "test6_patch2_tmr1_pacing": {
+      "passed": true,
+      "overrun_bc": 1,
+      "primask_after": 0,
+      "under_budget_bc": 0,
+      "under_budget_elapsed_ms": 15
+    },
+    "test7_spi2_freeze_wdt_safemode": {
+      "passed": true,
+      "hang_pc": "0x0002D716",
+      "safe_mode": 1,
+      "perf_active": 0,
+      "cache_magic": 0,
+      "fast_frames": 0,
+      "fallback_frames": 1,
+      "frame0_mismatches": 0
+    },
+    "test8_hardfault_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "perf_active": 0,
+      "cache_magic": 0,
+      "frame0_mismatches": 0
+    },
+    "test9_bootloop_3x_safemode": {
+      "passed": true,
+      "safe_mode": 1,
+      "last_fault_kind": 3,
+      "boot_fail_count": 3,
+      "frame0_mismatches": 0
+    },
+    "test10_ldrom_isp_recovery": {
+      "passed": true,
+      "normal_mode_ldrom_requested": true,
+      "normal_mode_wdt_disarmed": true,
+      "normal_mode_cache_cleared": true,
+      "safe_mode_ldrom_requested": true,
+      "safe_mode_wdt_disarmed": true,
+      "safe_mode_cache_cleared": true
+    }
+  }
+}

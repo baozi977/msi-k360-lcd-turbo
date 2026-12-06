@@ -1,0 +1,190 @@
+{
+  "cave_base": 184320,
+  "cave_size": 11992,
+  "mailbox_addr": 537001728,
+  "p3_perf_active_addr": 537001800,
+  "p3_perf_magic": "0xA55A0001",
+  "p4_index_addr": 536981504,
+  "p4_max_frames": 1024,
+  "p4_cache_magic": "0x50344958",
+  "p6_row_buf_0_addr": 536994304,
+  "p6_row_buf_1_addr": 536995072,
+  "p5_pal_buf_addr": 536996480,
+  "p8_k360s_state_addr": 536997024,
+  "p5_telemetry_addr": 537001828,
+  "p6_telemetry_addr": 537001844,
+  "p7_telemetry_addr": 537001860,
+  "p8_telemetry_addr": 537001876,
+  "custom_new_base": "0x08400000",
+  "custom_new_max_size": 10485756,
+  "hooks": {
+    "tmr1_irq_vec": {
+      "addr": "0x000C4",
+      "old_hex": "39870000",
+      "new_hex": "f1d00200"
+    },
+    "hardfault_lit": {
+      "addr": "0x0022C",
+      "old_hex": "f55d0000",
+      "new_hex": "11d30200"
+    },
+    "upload_erase_loop": {
+      "addr": "0x00F52",
+      "old_hex": "55480068012101eb1046",
+      "new_hex": "2cf02fff00b111e0a1e0"
+    },
+    "draw_from_file_lit": {
+      "addr": "0x03890",
+      "old_hex": "bdc00000",
+      "new_hex": "ddd80200"
+    },
+    "lcd_wdm_vtable": {
+      "addr": "0x06ACC",
+      "old_hex": "19e10000",
+      "new_hex": "5bd00200"
+    },
+    "splash_show_gif": {
+      "addr": "0x06E3C",
+      "old_hex": "01f050f9",
+      "new_hex": "26f0b0fa"
+    },
+    "mainloop_isp_poll": {
+      "addr": "0x06E4C",
+      "old_hex": "01f05afe",
+      "new_hex": "26f0c6fa"
+    },
+    "spim_dmm_tail": {
+      "addr": "0x075EE",
+      "old_hex": "236000bf",
+      "new_hex": "25f007fd"
+    },
+    "show_gif_step": {
+      "addr": "0x08172",
+      "old_hex": "fbf78ffb2048",
+      "new_hex": "25f0bff928e0"
+    },
+    "show_profile_custom": {
+      "addr": "0x0846C",
+      "old_hex": "134e301fd0f800903778",
+      "new_hex": "24f0cffd00bf00bf00bf"
+    },
+    "main_spim_init": {
+      "addr": "0x0EC84",
+      "old_hex": "00f014f9",
+      "new_hex": "1ef09afa"
+    }
+  },
+  "symbols": {
+    "p3_lcd_write_data_multiple": "0x0002D05A",
+    "p4_show_gif_step": "0x0002D4F4",
+    "p4_vstream_get_data": "0x0002D020",
+    "p5_select_custom_slot": "0x0002DE6C",
+    "p5_select_custom_slot_trampoline": "0x0002D00E",
+    "p5_upload_erase_blocks": "0x0002DDB4",
+    "p7_draw_from_file": "0x0002D8DC",
+    "p7_draw_fullframe_fast": "0x0002E340",
+    "p7_draw_span_fast": "0x0002F72C",
+    "p8_k360s_draw_frame": "0x0002EAF4",
+    "p8_show_k360s_step": "0x0002DB40",
+    "p8_tmr1_irq_handler": "0x0002D0F0",
+    "safety_boot_init_and_spim_init": "0x0002D1BC",
+    "safety_hardfault_handler": "0x0002D310",
+    "safety_mainloop_hook": "0x0002D3DC",
+    "safety_spim_dmm_trampoline": "0x0002D000",
+    "safety_spim_pre_dmm": "0x0002D494",
+    "safety_splash_show_gif": "0x0002D3A0"
+  },
+  "frozen_safety_ranges": [
+    {
+      "name": "SystemInit",
+      "start": "0x085D8",
+      "end": "0x0865A"
+    },
+    {
+      "name": "SYS_Init",
+      "start": "0x0F360",
+      "end": "0x0F3F2"
+    },
+    {
+      "name": "UART_Cmd_And_LDROM_ISP",
+      "start": "0x08B04",
+      "end": "0x095B0"
+    },
+    {
+      "name": "CPU_Reset_Helper",
+      "start": "0x07E08",
+      "end": "0x07E3E"
+    }
+  ],
+  "audit": {
+    "size": 196312,
+    "sum16": "0x9824",
+    "sha256": "6b3ff4baacf1ffd02d67f8228983165601a829393f5228d630f8431d8b427011",
+    "diffs": [
+      [
+        "0x000C4",
+        "0x000C7"
+      ],
+      [
+        "0x0022C",
+        "0x0022F"
+      ],
+      [
+        "0x00F52",
+        "0x00F5C"
+      ],
+      [
+        "0x03890",
+        "0x03893"
+      ],
+      [
+        "0x06ACC",
+        "0x06ACF"
+      ],
+      [
+        "0x06E3C",
+        "0x06E3D"
+      ],
+      [
+        "0x06E3E",
+        "0x06E40"
+      ],
+      [
+        "0x06E4C",
+        "0x06E4D"
+      ],
+      [
+        "0x06E4E",
+        "0x06E50"
+      ],
+      [
+        "0x075EE",
+        "0x075F2"
+      ],
+      [
+        "0x08172",
+        "0x08178"
+      ],
+      [
+        "0x0846C",
+        "0x08472"
+      ],
+      [
+        "0x08473",
+        "0x08476"
+      ],
+      [
+        "0x0EC84",
+        "0x0EC85"
+      ],
+      [
+        "0x0EC86",
+        "0x0EC88"
+      ],
+      [
+        "0x2CF7C",
+        "0x2FED8"
+      ]
+    ]
+  }
+}
